@@ -41,7 +41,3 @@ Abrir el notebook _Config en la raíz de AxoWorkshop/ y modificar las 3 variable
 python CAT = "mi_catalogo" # Tu catálogo SCH = "workshop_axo" # Tu schema VOL = "datos_fuentes" # Nombre del volumen
 
 ⚠️ Importante: Todos los notebooks heredan estas variables vía %run ../_Config. Solo necesitas configurarlas una vez.
-
-📂 Estructura del Workshop
-AxoWorkshop/ ├── 00_README_Instrucciones ← Este notebook ├── _Config ← Variables compartidas (catálogo, schema, volumen) ├── Autoloader/ │ ├── 01_Discovery_Checkpoint ← Directory Listing vs File Notification + Checkpoint │ ├── 02_Metadata_Schema ← Columna _metadata + Inferencia/evolución de esquema │ ├── 03_Data_Quality ← Archivos corruptos + rescued data │ └── 04_Monitoring ← cloud_files_state(), StreamingQueryListener └── Pipelines y Jobs/ ├── 01_Introduccion_Declarative_Pipelines ← Conceptos + actividad ├── 02_Orquestacion_Jobs ← Programación con Jobs └── pipelines/ ├── pipeline_bronze.sql ← Streaming Table (ingesta) ├── pipeline_silver.sql ← Streaming Table (limpieza + expectations) └── pipeline_gold.sql ← Materialized Views (KPIs)
-
